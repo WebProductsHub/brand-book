@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>21-Day Discipline Reset: Build Laser-Focus, Beat Laziness</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .cover {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            color: white;
+        }
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+        .section-title::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #1a2a6c, #b21f1f, #fdbb2d);
+            border-radius: 2px;
+        }
+        .day-card {
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+        }
+        .day-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .action-box {
+            background-color: rgba(72, 187, 120, 0.15);
+            border-left: 4px solid #48bb78;
+        }
+        .reflection-box {
+            background-color: rgba(237, 187, 67, 0.15);
+            border-left: 4px solid #ecc94b;
+        }
+        .psychology-box {
+            background-color: rgba(66, 153, 225, 0.15);
+            border-left: 4px solid #4299e1;
+        }
+        .phase-1 {
+            background: linear-gradient(to right, #f6d365 0%, #fda085 100%);
+        }
+        .phase-2 {
+            background: linear-gradient(to right, #84fab0 0%, #8fd3f4 100%);
+        }
+        .phase-3 {
+            background: linear-gradient(to right, #a18cd1 0%, #fbc2eb 100%);
+        }
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Cover Page -->
+    <div class="cover page-container">
+        <div class="w-full max-w-4xl mx-auto px-6">
+            <h1 class="text-6xl font-extrabold mb-4">21-Day Discipline Reset</h1>
+            <h2 class="text-3xl font-semibold mb-10">Build Laser-Focus, Beat Laziness</h2>
+            <p class="text-xl mb-6">Rewire Your Mind, Master Your Focus, and Reset Your Life in Just 21 Days</p>
+            <div class="mt-12">
+                <i class="fas fa-arrow-down text-3xl animate-bounce"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- About This Book -->
+    <div class="bg-white py-16 page-container">
+        <div class="w-full max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-8 section-title">About This Book</h2>
+            
+            <div class="bg-white rounded-lg shadow-lg p-8 mb-12">
+                <div class="mb-8">
+                    <h3 class="text-2xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-user-circle text-indigo-600 mr-3"></i>
+                        Who This Is For
+                    </h3>
+                    <p class="text-lg">
+                        Feeling lazy? Constantly distracted? Stuck in a rut? This book is specifically designed for anyone who struggles with focus, procrastination, or maintaining consistent habits. Whether you're a student facing deadlines, a professional seeking productivity, a creative needing consistent output, or someone simply wanting more control over your daily life - this reset will transform your approach to discipline.
+                    </p>
+                </div>
+                
+                <div class="mb-8">
+                    <h3 class="text-2xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-trophy text-indigo-600 mr-3"></i>
+                        What You'll Achieve
+                    </h3>
+                    <ul class="list-disc pl-6 text-lg">
+                        <li class="mb-2">Laser-sharp focus that lets you work deeply without distractions</li>
+                        <li class="mb-2">Unbreakable habit formation that withstands motivation fluctuations</li>
+                        <li class="mb-2">Sustainable energy management that prevents burnout</li>
+                        <li class="mb-2">Mental clarity that eliminates decision fatigue and overthinking</li>
+                        <li class="mb-2">A complete mindset shift from "I should" to "I am"</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-book-open text-indigo-600 mr-3"></i>
+                        How to Use This Book
+                    </h3>
+                    <p class="text-lg mb-4">
+                        This isn't just another book to read and forget. It's a daily practice that requires just 15 minutes of your time:
+                    </p>
+                    <ol class="list-decimal pl-6 text-lg">
+                        <li class="mb-2"><strong>Read:</strong> Spend 5 minutes reading the day's concept</li>
+                        <li class="mb-2"><strong>Act:</strong> Complete the 5-minute daily challenge</li>
+                        <li class="mb-2"><strong>Reflect:</strong> Take 5 minutes to journal your insights</li>
+                    </ol>
+                    <p class="text-lg mt-4">
+                        Follow the program in order, one day at a time. The sequence is intentionally designed to build upon itself. Mark your calendar for the next 21 days - your discipline transformation begins now.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <h3 class="text-2xl font-bold mb-6">Quick Start: How the 21-Day Reset Works</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-gradient-to-r from-red-100 to-red-200 p-6 rounded-lg">
+                        <h4 class="text-xl font-bold mb-2">Phase 1: Reset Your Mindset</h4>
+                        <p class="text-gray-800">Days 1-7</p>
+                        <p class="mt-2">Prepare your mind. Clear your blocks. Start small but smart.</p>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-green-100 to-green-200 p-6 rounded-lg">
+                        <h4 class="text-xl font-bold mb-2">Phase 2: Build Daily Momentum</h4>
+                        <p class="text-gray-800">Days 8-14</p>
+                        <p class="mt-2">Strengthen habits. Remove triggers. Upgrade your time.</p>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-purple-100 to-purple-200 p-6 rounded-lg">
+                        <h4 class="text-xl font-bold mb-2">Phase 3: Install Discipline as Identity</h4>
+                        <p class="text-gray-800">Days 15-21</p>
+                        <p class="mt-2">Become the type of person who finishes what they start.</p>
+                    </div>
+                </div>
+                
+                <div class="flex flex-col md:flex-row gap-6">
+                    <div class="flex-1 bg-blue-50 p-6 rounded-lg">
+                        <h4 class="text-xl font-bold mb-2 flex items-center">
+                            <i class="fas fa-clock text-blue-500 mr-2"></i>
+                            Time Investment
+                        </h4>
+                        <p>Just 15 minutes per day transforms into a discipline upgrade for life</p>
+                    </div>
+                    
+                    <div class="flex-1 bg-blue-50 p-6 rounded-lg">
+                        <h4 class="text-xl font-bold mb-2 flex items-center">
+                            <i class="fas fa-sync-alt text-blue-500 mr-2"></i>
+                            Built-in Flexibility
+                        </h4>
+                        <p>Works for any age, profession, or goal - adaptable to your unique situation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PART 1: RESET YOUR MINDSET -->
+    <div class="py-16 page-container">
+        <div class="w-full max-w-4xl mx-auto px-6">
+            <div class="phase-1 text-white p-8 rounded-lg mb-12">
+                <h2 class="text-4xl font-bold mb-4">PART 1: RESET YOUR MINDSET</h2>
+                <p class="text-xl italic">Days 1–7: Prepare your mind. Clear your blocks. Start small but smart.</p>
+            </div>
+
+            <!-- DAY 1 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 1: You Don't Need Motivation, You Need a System</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Most people wait to "feel motivated" before taking action. This is precisely why they fail. Motivation is emotional, unpredictable, and completely unreliable as a long-term strategy. Studies in behavioral psychology consistently show that motivation follows action, not the other way around.</p>
+                        <p>Your brain is designed to conserve energy, which means it naturally resists effort until it recognizes a pattern. This is why systems and rituals are infinitely more powerful than motivation - they bypass the need for emotional fuel and instead rely on automatic behaviors.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Design one simple morning ritual with 3 non-negotiable components that you'll perform regardless of how you feel. For example:</p>
+                        <ul class="list-disc pl-5 mb-3">
+                            <li>Drink 16oz of water immediately upon waking</li>
+                            <li>Make your bed without checking your phone first</li>
+                            <li>Write down your top 3 priorities for the day</li>
+                        </ul>
+                        <p>The key is to make these actions so simple that motivation becomes irrelevant. Focus on consistency over intensity.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>When have you successfully completed something despite not feeling motivated? What made this possible?</li>
+                            <li>What tasks do you currently depend on motivation to accomplish?</li>
+                            <li>What would your life look like if you acted based on systems instead of feelings?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 2 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 2: Decide Who You Want to Become</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Your brain forms its self-image based on the stories you tell yourself and the behaviors you consistently perform. This identity then drives future decisions and actions in a cycle that either reinforces or transforms who you are.</p>
+                        <p>Research in identity-based habit formation shows that when people shift from outcome-based goals ("I want to finish this project") to identity-based commitments ("I am the kind of person who completes what they start"), consistency increases dramatically. This happens because identity-aligned behaviors feel authentic rather than forced.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Create your one-line identity statement that embodies the disciplined person you're becoming. This isn't who you are today, but who you're committed to becoming. Examples:</p>
+                        <ul class="list-disc pl-5 mb-3">
+                            <li>"I am a focused creator who produces value every day."</li>
+                            <li>"I am a disciplined achiever who follows through consistently."</li>
+                            <li>"I am someone who keeps promises to myself without exception."</li>
+                        </ul>
+                        <p>Write this statement on a card and place it where you'll see it multiple times daily - bathroom mirror, desk, phone wallpaper, etc.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>What behaviors would naturally align with your new identity statement?</li>
+                            <li>What current habits contradict this identity?</li>
+                            <li>How would the person you're becoming handle your current challenges?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 3 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 3: Kill the "I'll Start Tomorrow" Loop</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Procrastination isn't about laziness—it's about emotional regulation. Your brain delays tasks that trigger negative emotions like anxiety, boredom, or uncertainty. The "tomorrow trap" provides temporary relief while creating a destructive cycle of guilt and inaction.</p>
+                        <p>Neuroscience shows that taking even tiny actions activates your brain's reward system, releasing dopamine that counteracts the initial resistance. This creates what psychologists call "success momentum"—the tendency for small wins to catalyze further action.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Identify the ONE project or task you've been postponing the longest. Now:</p>
+                        <ol class="list-decimal pl-5 mb-3">
+                            <li>Break it down to find a one-minute micro-action you could take right now</li>
+                            <li>Set a timer for exactly 60 seconds</li>
+                            <li>Complete that tiny action before the timer ends</li>
+                        </ol>
+                        <p>Examples: Open the document and write one sentence, send the first email, organize one drawer, read the first page, etc. The action must be so small it feels ridiculous to resist.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>How did you feel before, during, and after your one-minute action?</li>
+                            <li>What specific resistance stories does your mind create to justify postponing tasks?</li>
+                            <li>What would change if you took one tiny action immediately instead of planning to "start tomorrow"?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 4 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 4: The 5-Minute Launch Trick</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Your brain's limbic system (emotional center) overestimates the discomfort of challenging tasks before you begin. This creates what psychologists call the "starting problem"—a disproportionate resistance to initiation compared to continuation.</p>
+                        <p>The 5-minute technique works because it creates a psychological commitment small enough to bypass your brain's threat response while activating the principle of task continuity. Once in motion, the prefrontal cortex takes control from the emotion-driven limbic system, making rational decisions about continuing the task.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Select three different tasks you've been avoiding. For each one:</p>
+                        <ol class="list-decimal pl-5 mb-3">
+                            <li>Set a timer for exactly 5 minutes</li>
+                            <li>Commit to working on the task <i>only</i> until the timer rings</li>
+                            <li>Give yourself full permission to stop after 5 minutes</li>
+                            <li>Notice if you naturally want to continue past the timer</li>
+                        </ol>
+                        <p>The key insight isn't how much you accomplish in 5 minutes—it's recognizing how dramatically your perception of the task changes once you've started.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>How did your perception of each task change before versus during the 5 minutes?</li>
+                            <li>Did you continue past the timer on any tasks? If so, what made the difference?</li>
+                            <li>How could you use the 5-minute launch technique as part of your daily routine?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 5 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 5: Energy > Time</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">What appears as a discipline problem is often an energy management problem in disguise. Your willpower, focus, and motivation are all direct products of your physical energy state. Neurologically, your prefrontal cortex—the brain region responsible for discipline and decision-making—requires significant energy to function optimally.</p>
+                        <p>Sleep deprivation, dehydration, and poor nutrition directly impair executive function, creating a neurobiological environment where discipline becomes nearly impossible. Most people try to overcome these deficits with willpower, which is like trying to drive a car without fuel.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Complete this 3-part energy audit and correction:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li><strong>Sleep Reset:</strong> Set a non-negotiable bedtime for tonight that allows for 7-8 hours of sleep. Remove all screens 60 minutes before this time.</li>
+                            <li><strong>Hydration Protocol:</strong> Place a 32oz water bottle where you'll see it first thing tomorrow morning. Drink it completely before consuming anything else.</li>
+                            <li><strong>Energy Meal Plan:</strong> Prepare one energy-optimizing meal for tomorrow that includes protein, healthy fats, and complex carbohydrates. Eliminate all processed sugar.</li>
+                        </ol>
+                        <p class="font-bold">Remember: The most disciplined person cannot overcome the biological limitations of an energy-depleted brain.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>How does your energy level typically fluctuate throughout the day?</li>
+                            <li>Which energy-draining habits are you currently tolerating?</li>
+                            <li>How might your discipline challenges change if you optimized your energy first?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 6 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 6: Declutter to Discipline</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Your external environment directly shapes your internal state. Neuroscience research shows that visual clutter competes for your attention, draining cognitive resources that could otherwise be directed toward intentional action.</p>
+                        <p>Each object in your environment acts as a potential distraction, creating what scientists call "attention residue"—small fragments of mental energy tethered to items in your visual field. The cumulative effect is a mind that feels scattered, overwhelmed, and incapable of sustained focus.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Select ONE of these three environments to transform today:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li>
+                                <strong>Digital Declutter:</strong> Delete unused apps from your phone home screen. Organize remaining apps into folders. Clear all notifications.
+                            </li>
+                            <li>
+                                <strong>Workspace Reset:</strong> Clear your desk completely. Wipe it clean. Return only essential items. Create one designated space for active projects.
+                            </li>
+                            <li>
+                                <strong>Personal Space Clearing:</strong> Choose one drawer, shelf, or surface that's been bothering you. Remove everything. Return only what truly belongs.
+                            </li>
+                        </ol>
+                        <p>Focus on creating a sense of visual calm and intentionality. The goal isn't perfection but rather creating an environment that supports rather than sabotages your focus.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>How does your newly organized space feel different? Notice any changes in your thought patterns.</li>
+                            <li>What relationships do you notice between your physical environments and your mental state?</li>
+                            <li>Which other areas of your life might benefit from strategic decluttering?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 7 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 7: Your Laziness Type Quiz (With Action Fix)</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">"Laziness" isn't a character flaw—it's a symptom with different underlying causes. Behavioral science reveals distinct patterns of procrastination, each requiring a targeted intervention. Understanding your specific type allows for precision instead of generic advice.</p>
+                        <p>Research from motivation psychology shows that misdiagnosing your productivity blocks often leads to solutions that worsen the problem. For example, a perfectionist procrastinator who tries to "just push through" often increases their anxiety and further delays action.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge: Find Your Type</h4>
+                        <p class="mb-4">Read the descriptions below and identify which one resonates most strongly with your experience:</p>
+                        
+                        <div class="mb-4 p-3 border-l-4 border-red-400 bg-red-50">
+                            <h5 class="font-bold">Type 1: The Dopamine Junkie</h5>
+                            <p class="mb-2"><strong>Signs:</strong> Constantly distracted by easy entertainment, frequently checks phone, needs constant stimulation, struggles with "boring" tasks.</p>
+                            <p><strong>Solution:</strong> Create a distraction-free "focus zone" with all technology removed. Work in 25-minute blocks with timers. After work, engage in healthy, high-dopamine activities as rewards.</p>
+                        </div>
+                        
+                        <div class="mb-4 p-3 border-l-4 border-blue-400 bg-blue-50">
+                            <h5 class="font-bold">Type 2: The Perfectionist</h5>
+                            <p class="mb-2"><strong>Signs:</strong> Never starts because it won't be perfect, overprepares, researches endlessly, afraid of judgment.</p>
+                            <p><strong>Solution:</strong> Embrace the "ugly first draft" philosophy. Set clear time limits for preparation. Create accountability by sharing imperfect progress with trusted others.</p>
+                        </div>
+                        
+                        <div class="mb-4 p-3 border-l-4 border-green-400 bg-green-50">
+                            <h5 class="font-bold">Type 3: The Overwhelmed</h5>
+                            <p class="mb-2"><strong>Signs:</strong> Too many responsibilities, doesn't know where to start, feels constant anxiety, never feels "caught up."</p>
+                            <p><strong>Solution:</strong> Create a master list of everything, then identify the top 3 priorities only. Schedule dedicated blocks for small tasks. Learn to say no to new commitments.</p>
+                        </div>
+                        
+                        <div class="p-3 border-l-4 border-purple-400 bg-purple-50">
+                            <h5 class="font-bold">Type 4: The Purpose-Seeker</h5>
+                            <p class="mb-2"><strong>Signs:</strong> Lacks motivation because tasks feel meaningless, constantly asks "what's the point?", needs inspiration.</p>
+                            <p><strong>Solution:</strong> Connect daily tasks to deeper values and long-term vision. Find the "why" behind mundane activities. Create visual reminders of how current work leads to meaningful outcomes.</p>
+                        </div>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>Which type resonates most with you? Do you see elements of multiple types?</li>
+                            <li>How has misdiagnosing your "laziness" type led to ineffective solutions in the past?</li>
+                            <li>What specific strategy from your identified type will you implement tomorrow?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PART 2: BUILD DAILY MOMENTUM -->
+    <div class="py-16 page-container">
+        <div class="w-full max-w-4xl mx-auto px-6">
+            <div class="phase-2 text-white p-8 rounded-lg mb-12">
+                <h2 class="text-4xl font-bold mb-4">PART 2: BUILD DAILY MOMENTUM</h2>
+                <p class="text-xl italic">Days 8-14: Strengthen habits. Remove triggers. Upgrade your time.</p>
+            </div>
+
+            <!-- DAY 8 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 8: Build a Focus Bubble</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">The ability to sustain unbroken attention is becoming increasingly rare and increasingly valuable. Cognitive research shows that even brief interruptions can cost you up to 23 minutes of refocusing time. Each context switch depletes neural resources needed for deep work.</p>
+                        <p>Your brain's attention networks function best when they can dedicate all resources to a single cognitive thread. Creating environmental conditions that eliminate distractions doesn't just make focus easier—it makes it neurologically possible.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Create and execute your first "Focus Bubble" session:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li>Schedule a specific 60-minute block in your calendar for tomorrow</li>
+                            <li>Choose ONE important task that requires deep thinking</li>
+                            <li>Prepare your environment in advance:
+                                <ul class="list-disc pl-5 mt-1">
+                                    <li>Phone in another room or powered off completely</li>
+                                    <li>All notifications disabled on all devices</li>
+                                    <li>Physical space cleared of distractions</li>
+                                    <li>Water and any necessary materials prepared</li>
+                                    <li>Communicate to others that you're unavailable</li>
+                                </ul>
+                            </li>
+                            <li>Use a physical timer (not phone) to mark the session</li>
+                            <li>Work exclusively on your chosen task for the full duration</li>
+                        </ol>
+                        <p class="font-bold">The quality of your focus bubble is measured by a simple metric: zero interruptions, internal or external.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>What differences did you notice in the quality of your work during uninterrupted focus?</li>
+                            <li>Which distractions were hardest to eliminate? What unexpected interruptions occurred?</li>
+                            <li>How could you design your environment to make focus bubbles more effective?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 9 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 9: Design a "Discipline Trigger"</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Your brain operates largely on automatic patterns. Habit research shows that up to 45% of daily behaviors are not conscious decisions but routines triggered by environmental cues. These triggers create neural pathways that bypass the high-energy decision-making centers of your brain.</p>
+                        <p>By intentionally designing environmental triggers, you can activate desired behaviors without relying on willpower or motivation. This process, called "implementation intention," has been shown to increase follow-through by up to 300% in behavior change studies.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Create one powerful discipline trigger using this formula:</p>
+                        <div class="bg-gray-100 p-4 rounded-lg text-center font-bold mb-4">
+                            WHEN I [specific situation] → I WILL [specific action]
+                        </div>
+                        <p class="mb-4">Examples of effective discipline triggers:</p>
+                        <ul class="list-disc pl-5 mb-4">
+                            <li>When I put on my workout shoes → I will immediately go for a 10-minute walk</li>
+                            <li>When I sit at my desk in the morning → I will write for 20 minutes before opening email</li>
+                            <li>When I finish dinner → I will immediately wash all dishes</li>
+                            <li>When my alarm goes off → I will place both feet on the floor within 5 seconds</li>
+                        </ul>
+                        <p class="mb-3">Choose one trigger-action pair that would make the biggest difference in your discipline. Make it specific, immediate, and unmistakable. Implement it today.</p>
+                        <p>For maximum effectiveness, attach your new trigger to an existing habit or environmental cue that already occurs reliably in your day.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>What existing triggers in your environment are currently activating unproductive behaviors?</li>
+                            <li>How does your selected discipline trigger bypass resistance and decision fatigue?</li>
+                            <li>What other areas of your life could benefit from intentionally designed triggers?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 10 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 10: Fix Your Digital Environment</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Your digital environment is specifically engineered to fragment your attention. App notifications, endless feeds, and frequent alerts trigger dopamine responses that create addiction patterns in your neural pathways.</p>
+                        <p>Digital distraction isn't a matter of weak willpower—it's the result of sophisticated behavioral design targeting your brain's reward centers. Research shows the average person checks their phone 96 times daily (once every 10 minutes), with each check disrupting deep focus and reinforcing distraction patterns.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Complete this 3-part digital environment reset:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li><strong>Notification Audit:</strong> Go through every app on your phone and disable all non-essential notifications. Be ruthless—keep only those that are truly time-sensitive (calls, messages from key people).</li>
+                            <li><strong>Home Screen Cleanse:</strong> Remove all social media and entertainment apps from your phone's home screen. Place them in a folder on a secondary screen that requires intentional access.</li>
+                            <li><strong>Digital Borders:</strong> Install app or browser extensions that limit your time on distracting websites. Set specific time limits for social media apps.</li>
+                        </ol>
+                        <p>The goal isn't digital abstinence but digital intentionality—creating an environment where technology serves your goals rather than hijacking your attention.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>What digital habits have been most detrimental to your focus and discipline?</li>
+                            <li>How does your emotional state influence your digital consumption patterns?</li>
+                            <li>What positive digital environments could you create that would support your goals?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 11 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 11: Rule of 3 (Daily Tasks Rule)</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">The human brain is neurologically limited in how many priorities it can effectively juggle. Research in cognitive load theory demonstrates that working memory can only handle 3-4 chunks of information simultaneously. Beyond this threshold, decision quality deteriorates dramatically.</p>
+                        <p>Long to-do lists create what psychologists call "choice overload"—a state where too many options paralyze decision-making and trigger avoidance behaviors. By constraining your focus to three key priorities, you align your planning with your brain's natural processing capacity.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Implement the Rule of 3 methodology:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li>Take out a blank piece of paper or open a new note</li>
+                            <li>At the top, write today's date and this question: "What three things must I accomplish today to consider this day successful?"</li>
+                            <li>Select only three items—not two, not four</li>
+                            <li>For each item, specify:
+                                <ul class="list-disc pl-5 mt-1">
+                                    <li>Exactly what completion looks like</li>
+                                    <li>How much time you'll allocate to it</li>
+                                    <li>When specifically you'll work on it</li>
+                                </ul>
+                            </li>
+                            <li>Place this list where you'll see it throughout the day</li>
+                        </ol>
+                        <p class="font-bold">Critical rule: Do not move on to other tasks until your three priorities are complete. Everything else is a bonus, not a priority.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>How did limiting yourself to three priorities change your focus and productivity?</li>
+                            <li>What was most difficult about selecting only three items?</li>
+                            <li>How does the Rule of 3 compare to your previous task management approaches?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 12 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 12: Delay Your Dopamine</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Your brain's reward system evolved to motivate behaviors that ensure survival. In ancestral environments, rewards typically followed effort—hunt successfully, then feast. Modern technology has short-circuited this system by providing immediate, effort-free dopamine hits.</p>
+                        <p>Neuroplasticity research shows that constantly flooding your brain with easy rewards reduces dopamine receptor sensitivity over time. This creates a paradox where activities that should feel rewarding (completing work, exercising) become increasingly difficult to motivate yourself to do, while low-effort activities become your brain's default preference.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Implement the "Earned Enjoyment" protocol:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li><strong>Identify Your Top Dopamine Source</strong> - What low-effort, high-pleasure activity do you most frequently indulge in? (Social media, videos, gaming, etc.)</li>
+                            <li><strong>Create a Reward Ticket System</strong> - You must earn tickets through productive work before "spending" them on your dopamine activity</li>
+                            <li><strong>Set Conversion Rates</strong> - Example: 30 minutes of focused work = 10 minutes of your chosen reward</li>
+                            <li><strong>Track Visually</strong> - Use a simple notepad to log your earned and spent minutes</li>
+                        </ol>
+                        <p>The key isn't eliminating pleasurable activities but resequencing them to follow productive effort. This retrains your neurological reward pathways to associate discipline with pleasure rather than viewing them as opponents.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>How does the anticipation of a reward after work change your motivation to begin difficult tasks?</li>
+                            <li>What low-effort activities have become automatic defaults in your daily routine?</li>
+                            <li>How could delaying gratification reshape your relationship with both work and pleasure?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 13 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 13: Repetition > Intensity</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Neuroplasticity—your brain's ability to form new neural pathways—depends more on consistent repetition than occasional intensity. Research in habit formation shows that neurons that fire together repeatedly wire together permanently, regardless of the emotional intensity of each instance.</p>
+                        <p>This biological principle explains why small, consistent actions ultimately outperform sporadic heroic efforts. Your brain doesn't distinguish between "impressive" and "unimpressive" behaviors when forming neural patterns—it simply records and strengthens what you repeat.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Implement the "Minimum Viable Discipline" approach:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li><strong>Select One Key Habit</strong> - Choose one discipline practice you want to make permanent</li>
+                            <li><strong>Determine Your Non-Negotiable Minimum</strong> - What's the smallest version you could do daily without fail? Examples:
+                                <ul class="list-disc pl-5 mt-1">
+                                    <li>Reading: 1 page (not a chapter)</li>
+                                    <li>Writing: 50 words (not 1000)</li>
+                                    <li>Exercise: 5 push-ups (not 30 minutes)</li>
+                                    <li>Meditation: 1 minute (not 20)</li>
+                                </ul>
+                            </li>
+                            <li><strong>Create a Tracking System</strong> - Use a simple calendar or habit tracker app</li>
+                            <li><strong>Set Your Streak Goal</strong> - Commit to performing your minimum viable discipline every day for the next 7 days without exception</li>
+                        </ol>
+                        <p class="font-bold">Critical rule: You may do more than your minimum on good days, but never less—even on your worst days. Consistency trumps intensity.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>How does focusing on minimum viable actions change your resistance to starting?</li>
+                            <li>In what areas of your life have you been prioritizing intensity over consistency?</li>
+                            <li>How might your progress change if you maintained perfect consistency with small actions for 365 days?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 14 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 14: The Lazy Day Protocol</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Even the most disciplined individuals experience fluctuations in energy, motivation, and capacity. The difference between disciplined and undisciplined people isn't the absence of low-energy days—it's having systems to remain productive despite them.</p>
+                        <p>Research in performance psychology shows that acknowledging and adapting to energy fluctuations produces better long-term results than forcing consistent high performance. This approach prevents burnout while maintaining progress momentum, even during challenging periods.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Create your personalized "Lazy Day Protocol"—a pre-planned system for maintaining momentum when motivation and energy are at their lowest:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li><strong>Identify Your Fallback Tasks</strong> - List 3-5 productive activities you can do even when energy is minimal:
+                                <ul class="list-disc pl-5 mt-1">
+                                    <li>Organizing digital files</li>
+                                    <li>Administrative/maintenance tasks</li>
+                                    <li>Low-concentration review work</li>
+                                    <li>Planning/preparation for future projects</li>
+                                </ul>
+                            </li>
+                            <li><strong>Create Energy-Matched Task Categories</strong> - Group your regular responsibilities by energy level required:
+                                <ul class="list-disc pl-5 mt-1">
+                                    <li>High Energy: Creative work, complex problem-solving</li>
+                                    <li>Medium Energy: Meetings, standard work tasks</li>
+                                    <li>Low Energy: Email, organization, routine tasks</li>
+                                </ul>
+                            </li>
+                            <li><strong>Establish Your Minimum Daily Standard</strong> - What's the absolute floor of productivity you commit to, even on your worst days?</li>
+                        </ol>
+                        <p>Document your Lazy Day Protocol and keep it accessible. When you feel unmotivated, don't waste energy deciding what to do—simply activate your pre-made protocol.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>How do you typically respond to low-energy or low-motivation days?</li>
+                            <li>What patterns do you notice in the types of tasks you can still accomplish when motivation is low?</li>
+                            <li>How would having a pre-established Lazy Day Protocol change your consistency?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PART 3: INSTALL DISCIPLINE AS AN IDENTITY -->
+    <div class="py-16 page-container">
+        <div class="w-full max-w-4xl mx-auto px-6">
+            <div class="phase-3 text-white p-8 rounded-lg mb-12">
+                <h2 class="text-4xl font-bold mb-4">PART 3: INSTALL DISCIPLINE AS AN IDENTITY</h2>
+                <p class="text-xl italic">Days 15–21: Become the type of person who finishes what they start.</p>
+            </div>
+
+            <!-- DAY 15 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 15: The 2-Minute Morning Rule</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">The neural patterns established in the first moments of your day create a cascade effect that influences all subsequent behaviors. This neurological momentum explains why mornings are critical for discipline installation.</p>
+                        <p>Research in habit psychology shows that morning routines are particularly effective for behavior change because willpower is naturally highest, competing demands are minimal, and the prefrontal cortex is most responsive before becoming fatigued by decision-making.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Establish your 2-Minute Morning Win—a micro-ritual that ensures you start every day with a success:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li>Select a simple, high-value action that can be completed in 2 minutes or less immediately after waking</li>
+                            <li>Prepare everything needed for this action before bed tonight</li>
+                            <li>Execute your chosen 2-minute win tomorrow morning before doing anything else</li>
+                            <li>After completion, explicitly acknowledge your success ("I win the morning")</li>
+                        </ol>
+                        <p class="mb-3">Effective 2-minute morning wins include:</p>
+                        <ul class="list-disc pl-5 mb-3">
+                            <li>Making your bed with precision</li>
+                            <li>Drinking 16oz of water</li>
+                            <li>Writing three things you're grateful for</li>
+                            <li>Performing 10 push-ups or a 60-second plank</li>
+                            <li>Meditating for exactly 2 minutes</li>
+                        </ul>
+                        <p>The specific action matters less than ensuring it's immediately doable and creates a clear sense of accomplishment.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>How does successfully completing your first action of the day influence your subsequent behaviors?</li>
+                            <li>What are your current morning patterns? Do they set you up for discipline or distraction?</li>
+                            <li>What obstacles might prevent your 2-minute morning win, and how can you remove them?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 16 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 16: The "Discipline is Love" Shift</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Most people associate discipline with punishment, restriction, or forced compliance. This negative framing activates threat responses in the brain's amygdala, creating resistance to activities labeled as "discipline."</p>
+                        <p>Research in positive psychology shows that reframing discipline as self-care rather than self-control fundamentally changes neural responses. When discipline becomes an expression of self-respect rather than self-restriction, motivation shifts from avoidance to approach-oriented, activating the brain's reward centers instead of threat detection systems.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Complete this three-part reframing exercise:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li><strong>Language Audit</strong> - Document how you currently speak about discipline. Do you use terms like "have to," "force myself," "should," or "need to"?</li>
+                            <li><strong>Discipline as Self-Respect</strong> - For three key activities in your life, rewrite your internal narrative using this formula:
+                                <ul class="list-disc pl-5 mt-1 mb-3">
+                                    <li>From: "I need to exercise because I should lose weight."</li>
+                                    <li>To: "I choose to exercise because I respect my body's need for movement."</li>
+                                    <br>
+                                    <li>From: "I have to finish this project."</li>
+                                    <li>To: "I give myself the gift of completion and excellence."</li>
+                                </ul>
+                            </li>
+                            <li><strong>Daily Affirmation</strong> - Create and recite this affirmation twice today:
+                                <div class="bg-gray-100 p-4 rounded-lg text-center font-bold my-3">
+                                    "Discipline is how I show love to my future self. Each disciplined choice is an act of self-respect, not self-restriction."
+                                </div>
+                            </li>
+                        </ol>
+                        <p>Pay particular attention to how this reframing changes your emotional response to disciplined behaviors.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>How does viewing discipline as self-respect rather than self-control change your emotional response?</li>
+                            <li>In what areas of your life have you been treating discipline as punishment rather than love?</li>
+                            <li>How might this perspective shift change your consistency with challenging habits?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 17 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 17: Make Boredom Your Weapon</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Your brain's ability to tolerate boredom directly predicts your capacity for discipline and deep focus. In an age of constant stimulation, boredom tolerance has become a rare and valuable trait.</p>
+                        <p>Neuroscience research shows that the discomfort of boredom activates the brain's default mode network, which is essential for creative problem-solving, self-reflection, and connecting disparate ideas. By constantly escaping boredom through digital stimulation, you're actually handicapping your brain's most powerful thinking networks.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Complete the "Boredom Training Protocol":</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li><strong>Scheduled Boredom</strong> - Set a timer for exactly 10 minutes. During this time, do absolutely nothing. Don't read, check your phone, plan, or even meditate. Simply sit and experience the sensation of boredom.</li>
+                            <li><strong>Boredom Awareness</strong> - During your boredom session, observe the physical sensations and emotional responses that arise. Where in your body do you feel discomfort? What thoughts emerge?</li>
+                            <li><strong>Digital Displacement</strong> - Identify one daily activity where you typically use your phone to avoid boredom (waiting in line, eating alone, using the bathroom). Commit to experiencing that activity without digital distraction for the next 24 hours.</li>
+                        </ol>
+                        <p class="font-bold">Remember: Your capacity to tolerate boredom directly correlates with your capacity for focus, creative thinking, and discipline.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>What was most difficult about sitting with boredom for 10 minutes?</li>
+                            <li>How do you typically react when faced with unstimulating tasks or moments?</li>
+                            <li>How might improving your boredom tolerance enhance your discipline in areas requiring sustained focus?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 18 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 18: Upgrade Your Identity Language</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">The language you use to describe yourself and your actions directly shapes your neural pathways and behavioral patterns. Linguistic research shows that self-talk isn't just descriptive—it's constructive, actively building your perception of reality and identity.</p>
+                        <p>Phrases like "I have to" or "I should" create neurological resistance by framing actions as externally imposed obligations. By contrast, language that emphasizes choice and agency ("I choose to," "I get to") activates the brain's reward centers and reinforces your identity as someone who acts with intention rather than obligation.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Complete this identity language upgrade process:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li><strong>Language Audit</strong> - Throughout today, catch and document every instance where you use disempowering language about your actions and choices</li>
+                            <li><strong>Transformation Template</strong> - Use this framework to rewrite each statement:
+                                <div class="grid grid-cols-2 gap-4 my-4 bg-gray-100 p-4 rounded-lg">
+                                    <div>
+                                        <p class="font-bold text-red-500">DISEMPOWERED LANGUAGE</p>
+                                        <ul class="list-disc pl-5 mt-2">
+                                            <li>"I have to..."</li>
+                                            <li>"I should..."</li>
+                                            <li>"I need to..."</li>
+                                            <li>"I must..."</li>
+                                            <li>"I can't..."</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-green-500">EMPOWERED LANGUAGE</p>
+                                        <ul class="list-disc pl-5 mt-2">
+                                            <li>"I choose to..."</li>
+                                            <li>"I get to..."</li>
+                                            <li>"I'm creating..."</li>
+                                            <li>"I decide to..."</li>
+                                            <li>"I'm prioritizing..."</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li><strong>Identity Statements</strong> - Create three powerful "I am" statements that reflect the disciplined identity you're developing:
+                                <ul class="list-disc pl-5 mt-1">
+                                    <li>"I am someone who keeps promises to myself."</li>
+                                    <li>"I am consistent with my important priorities."</li>
+                                    <li>"I am the kind of person who finishes what they start."</li>
+                                </ul>
+                            </li>
+                        </ol>
+                        <p>Write your identity statements on note cards and place them where you'll see them multiple times daily.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>How does changing from "have to" to "choose to" shift your emotional response to tasks?</li>
+                            <li>What patterns do you notice in the situations where you most frequently use disempowered language?</li>
+                            <li>How might consistently upgrading your language reshape your identity over time?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 19 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 19: Track, Reflect, Adjust</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">The psychological principle of feedback loops explains why tracking behavior dramatically increases its consistency. When you measure and review your actions, you create a neurological bridge between intention and behavior that strengthens with each iteration.</p>
+                        <p>Research shows that simply tracking a behavior increases its frequency by 25-40%, even without additional interventions. This phenomenon, called the Hawthorne Effect, occurs because awareness itself acts as a behavioral regulator, especially when combined with reflection that connects actions to identity and values.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Create your personal Discipline Dashboard:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li><strong>Select Your Metrics</strong> - Choose 3-5 key behaviors that represent your discipline priorities. These should be:
+                                <ul class="list-disc pl-5 mt-1 mb-3">
+                                    <li>Specific and measurable</li>
+                                    <li>Completely within your control</li>
+                                    <li>Aligned with your identity goals</li>
+                                </ul>
+                                <p class="italic">Examples: Morning ritual completion, focus sessions completed, exercise consistency, planning sessions, etc.</p>
+                            </li>
+                            <li><strong>Design Your Tracker</strong> - Create a simple tracking system using:
+                                <ul class="list-disc pl-5 mt-1 mb-3">
+                                    <li>A physical calendar with symbols or colors</li>
+                                    <li>A habit tracking app</li>
+                                    <li>A simple spreadsheet</li>
+                                </ul>
+                            </li>
+                            <li><strong>Establish Your Review Ritual</strong> - Schedule a specific time each week (Sunday evening works well) to review your tracking data and reflect on patterns</li>
+                        </ol>
+                        <p>Remember: The goal of tracking isn't perfection but awareness and adjustment. Use your data to identify patterns and obstacles, then adapt your approach accordingly.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>What behavioral patterns have emerged during your discipline reset so far?</li>
+                            <li>Which specific metrics will be most meaningful for maintaining your discipline momentum?</li>
+                            <li>How will you ensure your tracking system is sustainable and actually used consistently?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 20 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 20: Create Your "Unbreakable Ritual"</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Consistency thrives within constraints. Behavioral research shows that establishing a single non-negotiable ritual creates a psychological anchor that stabilizes all other habits. This "keystone habit" phenomenon explains why certain behaviors have disproportionate influence on your entire behavioral ecosystem.</p>
+                        <p>By designating one ritual as sacred and unbreakable, you create what psychologists call a "bright line"—a clear, unambiguous boundary that eliminates decision fatigue and signals to your brain that some commitments transcend momentary preferences or circumstances.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Establish your Unbreakable Ritual by following these steps:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li><strong>Select Your Cornerstone</strong> - Choose one small but significant habit that you will perform every single day without exception. This should be:
+                                <ul class="list-disc pl-5 mt-1 mb-3">
+                                    <li>Completion time: Under 10 minutes</li>
+                                    <li>Difficulty level: Low to moderate</li>
+                                    <li>Value: High alignment with your core goals</li>
+                                    <li>Mobility: Can be done anywhere (even while traveling)</li>
+                                </ul>
+                            </li>
+                            <li><strong>Define Success Precisely</strong> - What exactly constitutes completion? Be specific about:
+                                <ul class="list-disc pl-5 mt-1 mb-3">
+                                    <li>Minimum requirements (duration, intensity, elements)</li>
+                                    <li>When during the day it must be completed</li>
+                                    <li>What counts as a legitimate exception (ideally: nothing)</li>
+                                </ul>
+                            </li>
+                            <li><strong>Create Accountability</strong> - How will you track your unbroken chain? Options include:
+                                <ul class="list-disc pl-5 mt-1">
+                                    <li>Physical calendar with visible chain of X's</li>
+                                    <li>Accountability partner with daily check-ins</li>
+                                    <li>Public tracking or commitment</li>
+                                </ul>
+                            </li>
+                        </ol>
+                        <p class="mb-3">Examples of effective Unbreakable Rituals:</p>
+                        <ul class="list-disc pl-5">
+                            <li>Reading 3 pages of a growth-focused book</li>
+                            <li>Writing 100 words toward your primary project</li>
+                            <li>Completing a specific 5-minute workout</li>
+                            <li>Meditating for 5 minutes</li>
+                            <li>Planning tomorrow's top priorities</li>
+                        </ul>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>Why did you choose this particular ritual as your unbreakable commitment?</li>
+                            <li>What potential obstacles might threaten your unbroken chain, and how will you address them?</li>
+                            <li>How might consistently maintaining one unbreakable ritual influence your identity and other habits?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DAY 21 -->
+            <div class="day-card bg-white mb-10">
+                <div class="bg-gray-800 text-white p-5">
+                    <h3 class="text-2xl font-bold">Day 21: The Forever Reset Mindset</h3>
+                </div>
+                <div class="p-6">
+                    <div class="psychology-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">The Psychology</h4>
+                        <p class="mb-3">Behavioral science shows that the most successful people aren't those who never fall—they're those who develop systematic ways to reset quickly after disruptions. This resilience isn't innate but learned through cultivating what psychologists call a "growth mindset" about discipline itself.</p>
+                        <p>Research in habit formation demonstrates that consistency isn't about perfect performance but about minimizing the gap between getting off track and getting back on track. By developing explicit reset protocols, you transform temporary setbacks from permanent derailments into brief pauses in an ongoing journey.</p>
+                    </div>
+
+                    <div class="action-box p-5 rounded mb-6">
+                        <h4 class="text-xl font-bold mb-3">Today's Challenge</h4>
+                        <p class="mb-3">Create your Forever Reset Protocol:</p>
+                        <ol class="list-decimal pl-5 mb-4">
+                            <li><strong>Identify Potential Derailments</strong> - List 3-5 scenarios most likely to disrupt your discipline:
+                                <ul class="list-disc pl-5 mt-1 mb-3">
+                                    <li>Travel or vacation</li>
+                                    <li>High-stress work periods</li>
+                                    <li>Illness or energy disruption</li>
+                                    <li>Schedule changes or life transitions</li>
+                                </ul>
+                            </li>
+                            <li><strong>Design Minimum Viable Discipline</strong> - For each scenario, define the absolute minimum habits you commit to maintaining:
+                                <ul class="list-disc pl-5 mt-1 mb-3">
+                                    <li>Normal days: Full discipline protocol</li>
+                                    <li>Challenging days: Reduced but consistent core habits</li>
+                                    <li>Emergency days: 1-2 non-negotiable anchor habits only</li>
+                                </ul>
+                            </li>
+                            <li><strong>Create Your Reset Trigger</strong> - Establish a specific phrase or action that signals the formal restart of your discipline practice after disruption</li>
+                            <li><strong>Schedule Quarterly Resets</strong> - Mark your calendar for a deliberate discipline review and renewal every 90 days</li>
+                        </ol>
+                        <p class="font-bold">Remember: The skill isn't avoiding falls—it's becoming an expert at getting back up quickly, without drama or self-judgment.</p>
+                    </div>
+
+                    <div class="reflection-box p-5 rounded">
+                        <h4 class="text-xl font-bold mb-3">Reflection Questions</h4>
+                        <ul class="list-disc pl-5">
+                            <li>How has your relationship with discipline evolved during this 21-day reset?</li>
+                            <li>What specific strategies from this program have been most effective for your unique situation?</li>
+                            <li>How will you approach inevitable disruptions differently now than you would have 21 days ago?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BONUS SECTION -->
+    <div class="bg-gray-100 py-16 page-container">
+        <div class="w-full max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center">BONUS SECTION</h2>
+
+            <!-- Discipline Tools & Printables -->
+            <div class="bg-white rounded-lg shadow-lg p-8 mb-12">
+                <h3 class="text-2xl font-bold mb-6 flex items-center">
+                    <i class="fas fa-tools text-indigo-600 mr-3"></i>
+                    Discipline Tools & Printables
+                </h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-gray-50 p-5 rounded-lg">
+                        <h4 class="text-xl font-bold mb-3">Daily Trackers</h4>
+                        <ul class="list-disc pl-5">
+                            <li>Habit Streak Calendar</li>
+                            <li>Focus Session Log</li>
+                            <li>Energy & Mood Tracker</li>
+                            <li>Daily Win Journal</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-5 rounded-lg">
+                        <h4 class="text-xl font-bold mb-3">Affirmation Audios</h4>
+                        <ul class="list-disc pl-5">
+                            <li>Morning Discipline Booster (5 min)</li>
+                            <li>Focus Activation Sequence (3 min)</li>
+                            <li>Evening Reset & Review (4 min)</li>
+                            <li>Identity Reinforcement (2 min)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-5 rounded-lg">
+                        <h4 class="text-xl font-bold mb-3">Digital Wallpapers</h4>
+                        <ul class="list-disc pl-5">
+                            <li>Phone Lock Screen Reminders</li>
+                            <li>Desktop Focus Prompts</li>
+                            <li>Visual Motivation Cues</li>
+                            <li>Quote Series: Discipline Masters</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-5 rounded-lg">
+                        <h4 class="text-xl font-bold mb-3">Journal Templates</h4>
+                        <ul class="list-disc pl-5">
+                            <li>Morning Clarity Protocol</li>
+                            <li>Resistance Processing Worksheet</li>
+                            <li>Weekly Review Framework</li>
+                            <li>Progress Celebration Log</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7 Discipline Truths to Remember -->
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <h3 class="text-2xl font-bold mb-6 flex items-center">
+                    <i class="fas fa-lightbulb text-indigo-600 mr-3"></i>
+                    7 Discipline Truths to Remember
+                </h3>
+                
+                <div class="space-y-6">
+                    <div class="p-5 bg-indigo-50 rounded-lg">
+                        <h4 class="text-xl font-bold mb-2">1. Done is better than perfect</h4>
+                        <p>Perfectionism is procrastination disguised as quality control. Completion generates momentum that perfection never will.</p>
+                    </div>
+                    
+                    <div class="p-5 bg-indigo-50 rounded-lg">
+                        <h4 class="text-xl font-bold mb-2">2. You can't break habits. You only replace them.</h4>
+                        <p>Neural pathways don't disappear—they're only overwritten with new patterns. Focus on building rather than breaking.</p>
+                    </div>
+                    
+                    <div class="p-5 bg-indigo-50 rounded-lg">
+                        <h4 class="text-xl font-bold mb-2">3. Action first, motivation second</h4>
+                        <p>Motivation is the result of action, not its cause. Start moving and your mind will follow.</p>
+                    </div>
+                    
+                    <div class="p-5 bg-indigo-50 rounded-lg">
+                        <h4 class="text-xl font-bold mb-2">4. Environment trumps willpower every time</h4>
+                        <p>Design your surroundings to make discipline easy rather than relying on mental strength alone.</p>
+                    </div>
+                    
+                    <div class="p-5 bg-indigo-50 rounded-lg">
+                        <h4 class="text-xl font-bold mb-2">5. Small, consistent actions create extraordinary outcomes</h4>
+                        <p>The compound effect of tiny improvements over time is the most reliable path to transformation.</p>
+                    </div>
+                    
+                    <div class="p-5 bg-indigo-50 rounded-lg">
+                        <h4 class="text-xl font-bold mb-2">6. Identity change precedes behavior change</h4>
+                        <p>Focus on becoming the type of person who naturally does what you're trying to force yourself to do.</p>
+                    </div>
+                    
+                    <div class="p-5 bg-indigo-50 rounded-lg">
+                        <h4 class="text-xl font-bold mb-2">7. Discipline is freedom, not restriction</h4>
+                        <p>True freedom comes from the capacity to direct your life intentionally rather than being driven by impulse and circumstance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="bg-gray-900 text-white py-12 page-container">
+        <div class="w-full max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6">Your Discipline Journey Continues</h2>
+            <p class="text-lg mb-8">This 21-day reset is just the beginning. Remember that discipline isn't a destination but a practice—one that grows stronger with every intentional choice you make.</p>
+            <p class="text-lg">Continue building on what you've learned, tracking your progress, and celebrating your wins. The disciplined life you're creating is worth every moment of effort.</p>
+            <div class="mt-12">
+                <p class="text-xl font-bold">21-Day Discipline Reset</p>
+                <p class="text-md">Build Laser-Focus, Beat Laziness</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
